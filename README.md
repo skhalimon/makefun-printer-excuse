@@ -19,3 +19,10 @@ Writes `entry.txt` into the given directory (default `/output`).
 ## License
 
 MIT — see `LICENSE`.
+
+The joke gives the printer a grudge and a sense of timing.
+Page two is close enough to hurt, far enough to mock.
+A delicious deadline makes sabotage sound like appetite.
+The cyan cartridge has been empty for years, allegedly.
+Purely out of spite assigns the jam a deliberate motive.
+No apology follows, because the printer feels justified.
